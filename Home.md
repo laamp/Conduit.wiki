@@ -2,9 +2,9 @@ Welcome to the Taskandra wiki!
 
 # Taskandra Design Documents
 
-[Taskandra Live](about:blank)
-* [Feature List](about:blank)
-* [Database Schema](about:blank)
-* [Backend Routes](about:blank)
-* [Frontend Routes](about:blank)
-* [Sample State](about:blank)
+[Taskandra Live](https://github.com/laamp/Taskandra/wiki)
+* [Feature List](https://github.com/laamp/Taskandra/wiki/feature-list)
+* [Database Schema](https://github.com/laamp/Taskandra/wiki/database-schema)
+* [Backend Routes](https://github.com/laamp/Taskandra/wiki/backend-routes)
+* [Frontend Routes](https://github.com/laamp/Taskandra/wiki/frontend-routes)
+* [Sample State](https://github.com/laamp/Taskandra/wiki/sample-state)
