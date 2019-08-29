@@ -1,6 +1,6 @@
-Welcome to the Taskandra wiki!
+Welcome to the Conduit Wiki Pages!
 
-# Taskandra Design Documents
+# Conduit Design Documents
 
 [Taskandra Live](https://github.com/laamp/Taskandra/wiki)
 * [Feature List](https://github.com/laamp/Taskandra/wiki/feature-list)
