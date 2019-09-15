@@ -10,7 +10,7 @@
   * dashboard / home view
 * `/project/:id`
   * project show / tasks index view
-* `/project`
+* `/project/new`
   * new project
 * `/task`
   * new task
